@@ -1,0 +1,175 @@
+{
+  "saveAt": 1777882698293,
+  "state": {
+    "money": 285974072389.00867,
+    "clickValue": 1,
+    "incomePerSecond": 571386281,
+    "upgrades": [
+      {
+        "id": "intern",
+        "name": "Stagiaire",
+        "icon": "student",
+        "baseCost": 10,
+        "incomePerSecondGain": 1,
+        "count": 41,
+        "description": "Un premier coup de main pour faire avancer le projet."
+      },
+      {
+        "id": "freelancer",
+        "name": "Freelance",
+        "icon": "briefcase",
+        "baseCost": 50,
+        "incomePerSecondGain": 3,
+        "count": 40,
+        "description": "Un renfort ponctuel pour accelerer la production."
+      },
+      {
+        "id": "developer",
+        "name": "Developpeur",
+        "icon": "code",
+        "baseCost": 150,
+        "incomePerSecondGain": 8,
+        "count": 40,
+        "description": "Un profil technique pour livrer plus vite."
+      },
+      {
+        "id": "marketer",
+        "name": "Marketeur",
+        "icon": "megaphone",
+        "baseCost": 400,
+        "incomePerSecondGain": 20,
+        "count": 40,
+        "description": "Il attire plus de clients et augmente les revenus."
+      },
+      {
+        "id": "automation",
+        "name": "Automatisation",
+        "icon": "gear",
+        "baseCost": 1000,
+        "incomePerSecondGain": 45,
+        "count": 40,
+        "description": "Des outils pour produire sans intervention manuelle."
+      },
+      {
+        "id": "office",
+        "name": "Bureaux",
+        "icon": "buildings",
+        "baseCost": 2500,
+        "incomePerSecondGain": 100,
+        "count": 40,
+        "description": "Un espace pour agrandir l'equipe et structurer la startup."
+      },
+      {
+        "id": "startup-squad",
+        "name": "Startup Squad",
+        "icon": "briefcase",
+        "baseCost": 7000,
+        "incomePerSecondGain": 240,
+        "count": 40,
+        "description": "Une equipe complete qui fait tourner la machine sans pause."
+      },
+      {
+        "id": "lead-engineer",
+        "name": "Lead Engineer",
+        "icon": "code",
+        "baseCost": 18000,
+        "incomePerSecondGain": 650,
+        "count": 44,
+        "description": "Architecture solide, livraisons rapides et moins de chaos."
+      },
+      {
+        "id": "growth-campaign",
+        "name": "Campagne Growth",
+        "icon": "megaphone",
+        "baseCost": 50000,
+        "incomePerSecondGain": 1800,
+        "count": 43,
+        "description": "Une machine marketing qui transforme l'attention en cash."
+      },
+      {
+        "id": "robot-factory",
+        "name": "Usine Robotisee",
+        "icon": "gear",
+        "baseCost": 125000,
+        "incomePerSecondGain": 4200,
+        "count": 43,
+        "description": "La production s'automatise a grande echelle, jour et nuit."
+      },
+      {
+        "id": "hq-tower",
+        "name": "Tour HQ",
+        "icon": "buildings",
+        "baseCost": 350000,
+        "incomePerSecondGain": 11000,
+        "count": 43,
+        "description": "Un siege social imposant pour piloter une vraie multinationale."
+      },
+      {
+        "id": "academy",
+        "name": "Academie Interne",
+        "icon": "student",
+        "baseCost": 900000,
+        "incomePerSecondGain": 25000,
+        "count": 43,
+        "description": "Tu formes en continu les talents qui feront exploser la croissance."
+      },
+      {
+        "id": "venture-fund",
+        "name": "Fonds d'Investissement",
+        "icon": "briefcase",
+        "baseCost": 2500000,
+        "incomePerSecondGain": 65000,
+        "count": 43,
+        "description": "Le capital afflue et transforme ta startup en machine a rachats."
+      },
+      {
+        "id": "ai-platform",
+        "name": "Plateforme IA",
+        "icon": "code",
+        "baseCost": 7000000,
+        "incomePerSecondGain": 180000,
+        "count": 43,
+        "description": "Une plateforme logicielle qui genere de la valeur a grande echelle."
+      },
+      {
+        "id": "global-brand",
+        "name": "Marque Mondiale",
+        "icon": "megaphone",
+        "baseCost": 18000000,
+        "incomePerSecondGain": 500000,
+        "count": 43,
+        "description": "Ta marque devient incontournable et vend presque toute seule."
+      },
+      {
+        "id": "quantum-automation",
+        "name": "Automatisation Quantique",
+        "icon": "gear",
+        "baseCost": 45000000,
+        "incomePerSecondGain": 1300000,
+        "count": 43,
+        "description": "Des systemes ultra-avances font exploser la cadence de production."
+      },
+      {
+        "id": "megacity-campus",
+        "name": "Campus Megalopole",
+        "icon": "buildings",
+        "baseCost": 120000000,
+        "incomePerSecondGain": 3200000,
+        "count": 43,
+        "description": "Une ville entiere tourne autour de ton entreprise et de ses revenus."
+      },
+      {
+        "id": "elite-founder-school",
+        "name": "Ecole des Fondateurs",
+        "icon": "student",
+        "baseCost": 300000000,
+        "incomePerSecondGain": 8000000,
+        "count": 43,
+        "description": "Tu formes une generation complete de leaders qui enrichissent ton empire."
+      }
+    ],
+    "totalClicks": 133,
+    "totalEarned": 285974072389.00867
+  },
+  "version": 1
+}
